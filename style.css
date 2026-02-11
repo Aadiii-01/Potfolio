@@ -1,0 +1,13 @@
+h1{
+    color: brown;
+    font-size: 50px;
+    text-align: center;
+}
+#image{
+    height: 500px;
+    width: 700px;
+}
+.rating{
+    color: #bc9845 ;
+    background-color: pink;
+}
